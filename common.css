@@ -58,3 +58,8 @@ a.card span{font-size:.92rem;color:var(--sub)}
 .row{display:flex;gap:10px;padding:9px 4px;border-bottom:1px solid var(--line);font-size:.95rem}
 .row .n{flex:0 0 2.6em;color:var(--accent);font-weight:700}
 .row .o{color:var(--sub);font-size:.9rem}
+
+/* ===== 자세히 보기 (목록 카드 안 상세 펼침) ===== */
+details.more{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
+details.more summary{cursor:pointer;color:var(--accent);font-size:.9rem;font-weight:600;list-style:revert}
+details.more .more-body{margin-top:10px}
